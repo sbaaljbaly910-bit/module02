@@ -1,0 +1,37 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|-----------|--------------|--------------|------------|-------|
+| Housing | 1400.00 | 1400.00 | 1400.00 | 4200.00 |
+| Food & Supplies | 650.00 | 782.40 | 660.00 | 2092.40 |
+| Transport & Parking | 310.00 | 310.00 | 310.00 | 930.00 |
+| Subscriptions & Media | 45.98 | 45.98 | 64.97 | 156.93 |
+| Insurance | 185.00 | 185.00 | 185.00 | 555.00 |
+| Leisure & Education | 1028.00 | 1030.00 | 1030.02 | 3088.02 |
+| Total | 3618.98 | 3753.38 | 3649.99 | 11022.35 |
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| 14th (2 months ago) | Hyperion Supermarket | 132.40 | Double debit charged twice for the same purchase |
+| Ongoing (3 months) | StreamGalaxy | 12.99 | Duplicate subscription fee billed twice per month |
+| Last month | StreamGalaxy | 15.99 | Unannounced price increase from €12.99 to €15.99 |
+| Ongoing (3 months) | Towel Insurance | 45.00 | Duplicate home insurance policy along with Vogon Insurance |
+| Last month | Galactic Prime | 8.99 | Unrequested new subscription added to the statement |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Cancel duplicate StreamGalaxy subscription | €12.99 × 12 months | 155.88 |
+| Cancel duplicate Towel Home Insurance | €45.00 × 12 months | 540.00 |
+| Cancel unused Galactic Prime subscription | €8.99 × 12 months | 107.88 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------|---------|
+| Rent | 1650.00 | New monthly rent on Magrathea including charges |
+| Food & Supplies | 650.00 | Adjusted baseline monthly grocery budget |
+| Transport & Parking | 0.00 | Cancelled Light City parking and transit pass |
+| Local Subscriptions & Canteen | 0.00 | Cancelled Light City gym and school canteen expenses |
+| Single Home Insurance | 140.00 | Consolidated insurance after removing duplicate policy |
+| Essential Subscriptions | 28.98 | Retained single StreamGalaxy + basic digital media |
+| Total | 2468.98 | Projected new monthly expenditure |
